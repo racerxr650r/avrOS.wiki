@@ -9,6 +9,9 @@ This is the landing page for the avrOS wiki. It is the "table of contents" for t
 ## External Links
 
 * [AVR DA Datasheet](https://ww1.microchip.com/downloads/en/DeviceDoc/AVR128DA28-32-48-64-Data-Sheet-40002183C.pdf) - Microchips AVR DA family data sheet
+* [Microchip Packs Repository](http://packs.download.atmel.com/) - Microchips repository for processor support family packs for gcc compiler
+* [avr-gcc](https://gcc.gnu.org/wiki/avr-gcc) - Wiki page for avr-gcc found in the general Gnu GCC wiki pages
+* [avr-libc](https://www.nongnu.org/avr-libc/user-manual/index.html) - Standard C library for AVR-GCC
 * [Avrdude](https://github.com/avrdudes/avrdude) - AVR Downloader Uploader
 * [Bloom](https://bloom.oscillate.io/) - On-chip debugging for AVR microcontrollers, on GNU/Linux
 * [Libcester](https://github.com/exoticlibraries/libcester) - A robust header only unit testing framework for C programming language.
