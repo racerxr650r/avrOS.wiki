@@ -4,7 +4,7 @@ This is the landing page for the avrOS wiki. It is the "table of contents" for t
 
 ## avrOS Wiki Pages
 
-* [avrOS Project Roadmap](https://github.com/racerxr650r/avrOS/wiki/avrOS-Project-Roadmap)
+* [avrOS Project Road Map](https://github.com/racerxr650r/avrOS/wiki/avrOS-Project-Road-Map)
 
 ## External Links
 
