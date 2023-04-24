@@ -13,6 +13,7 @@ This is the landing page for the avrOS wiki. It is the "table of contents" for t
 * [avr-gcc](https://gcc.gnu.org/wiki/avr-gcc) - Wiki page for avr-gcc found in the general Gnu GCC wiki pages
 * [avr-libc](https://www.nongnu.org/avr-libc/user-manual/index.html) - Standard C library for AVR-GCC
 * [Avrdude](https://github.com/avrdudes/avrdude) - AVR Downloader Uploader
+* [pymcuprog](https://github.com/microchip-pic-avr-tools/pymcuprog) - Python utility for programming various Microchip MCU devices using Microchip CMSIS-DAP based debuggers
 * [Bloom](https://bloom.oscillate.io/) - On-chip debugging for AVR microcontrollers, on GNU/Linux
 * [Libcester](https://github.com/exoticlibraries/libcester) - A robust header only unit testing framework for C programming language.
 
