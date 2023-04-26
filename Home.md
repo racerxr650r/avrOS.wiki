@@ -16,5 +16,6 @@ This is the landing page for the avrOS wiki. It is the "table of contents" for t
 * [pymcuprog](https://github.com/microchip-pic-avr-tools/pymcuprog) - Python utility for programming various Microchip MCU devices
 * [Bloom](https://bloom.oscillate.io/) - On-chip debugging for AVR microcontrollers, on GNU/Linux
 * [Libcester](https://github.com/exoticlibraries/libcester) - A robust header only unit testing framework for C programming language.
+* [Serial Studio](https://github.com/Serial-Studio/Serial-Studio) - Serial Studio is a data visualization program to visualize data from serial interface
 
 
