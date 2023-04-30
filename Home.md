@@ -18,3 +18,4 @@ This is the landing page for the avrOS wiki. It is the "table of contents" for t
 * [Libcester](https://github.com/exoticlibraries/libcester) - A robust header only unit testing framework for C programming language.
 * [Serial Studio](https://github.com/Serial-Studio/Serial-Studio) - Serial Studio is a data visualization program to visualize data from serial interface
 * [8x8 Pixel ROM Font Editor](https://www.min.at/prinz/o/software/pixelfont/) - Simple to use 8x8 font editor that outputs C header files (Windows Only)
+* [Microsoft Speech SDK 5.1 w/TSSAPP](https://www.microsoft.com/en-us/download/details.aspx?id=10121) - Download the SpeechSDK51.exe to install the TTSAPP.exe for simple text to speech you can save to .wav files (Windows Only)
