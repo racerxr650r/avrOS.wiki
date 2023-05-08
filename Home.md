@@ -21,3 +21,6 @@ This is the landing page for the avrOS wiki. It is the "table of contents" for t
 * [Microsoft Speech SDK 5.1 w/TSSAPP](https://www.microsoft.com/en-us/download/details.aspx?id=10121) - Download the SpeechSDK51.exe to install the TTSAPP.exe for simple text to speech you can save to .wav files (Windows Only)
 * [Micro text editor](https://micro-editor.github.io/) - A modern and intuitive terminal-based text editor
     * [Install instructions for PI OS](https://lindevs.com/install-micro-text-editor-on-raspberry-pi)
+* [Neovim](https://neovim.io/) - hyperextensible Vim-based text editor
+* [Geany](https://www.geany.org/) - Simple lightweight GUI-based programmer's IDE
+* [GTKTerm](https://github.com/Jeija/gtkterm) - Simple, graphical (GTK+) serial port terminal emulator for Linux
