@@ -24,3 +24,14 @@ This is the landing page for the avrOS wiki. It is the "table of contents" for t
 * [Neovim](https://neovim.io/) - hyperextensible Vim-based text editor
 * [Geany](https://www.geany.org/) - Simple lightweight GUI-based programmer's IDE
 * [GTKTerm](https://github.com/Jeija/gtkterm) - Simple, graphical (GTK+) serial port terminal emulator for Linux
+* [Kicad](https://www.kicad.org/) - A Cross Platform and Open Source Electronics Design Automation Suite
+   ```console
+   sudo add-apt-repository ppa:kicad/kicad-7.0-releases
+   sudo apt update
+   sudo apt install kicad
+   ```
+* [Microchip Kicad]() - Microchip's symbol libraries for Kicad (6.0+)
+   ```console
+   wget https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/3ec40517b37d78faf7ff5504c81362420c4b601f/MCU_Microchip_AVR_Dx.kicad_sym
+   ```
+   
