@@ -34,4 +34,13 @@ This is the landing page for the avrOS wiki. It is the "table of contents" for t
    ```console
    wget https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/3ec40517b37d78faf7ff5504c81362420c4b601f/MCU_Microchip_AVR_Dx.kicad_sym
    ```
-   
+* [Meld](https://github.com/GNOME/meld) - Visual diff and merge tool targeted at developers
+  ```console
+  sudo apt update
+  sudo apt install meld
+  ```
+* [Git-Cola](https://git-cola.github.io/) - Sleek and powerful graphical user interface for [Git](https://git-scm.com/)
+  ```console
+  sudo apt update
+  sudoe apt install git-cola
+  ```
