@@ -9,7 +9,7 @@ This is the landing page for the avrOS wiki. It is the "table of contents" for t
 ## External Links
 
 * [AVR DA Datasheet](https://ww1.microchip.com/downloads/en/DeviceDoc/AVR128DA28-32-48-64-Data-Sheet-40002183C.pdf) - Microchips AVR DA family data sheet
-* [AVR DA Errata](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/Errata/AVR128DA-28-32-48-64-SilConErrataClarif-DS80000882.pdf)
+* [AVR DA Errata](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/Errata/AVR128DA-28-32-48-64-SilConErrataClarif-DS80000882.pdf) - AVR128DA Silicon Errata and Data Sheet Clarification
 * [Microchip Packs Repository](http://packs.download.atmel.com/) - Microchips repository for processor support family packs for gcc compiler
 * [avr-gcc](https://gcc.gnu.org/wiki/avr-gcc) - Wiki page for avr-gcc found in the general Gnu GCC wiki pages
 * [avr-libc](https://www.nongnu.org/avr-libc/user-manual/index.html) - Standard C library for AVR-GCC
