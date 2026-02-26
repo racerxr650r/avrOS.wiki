@@ -47,3 +47,4 @@ This is the landing page for the avrOS wiki. It is the "table of contents" for t
   ```
 * [GNU Complexity User Manual](https://www.gnu.org/software/complexity/manual/complexity.pdf)
 * [Cppcheck User Manual](https://cppcheck.sourceforge.io/manual.pdf)
+* [PID Tuner Controller](https://pidtuner.github.io/#/)
